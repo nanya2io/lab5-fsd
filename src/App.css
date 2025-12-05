@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: #fafafa;
+}
+
+.wrapper {
+  max-width: 650px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  background: #ff5a5f;
+  color: white;
+  text-align: center;
+  padding: 14px 0;
+  font-weight: bold;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.card {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.card:last-child {
+  border-bottom: none;
+}
+
+.card-img {
+  width: 140px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.location-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.pin {
+  color: red;
+}
+
+.location-text {
+  letter-spacing: 1px;
+  color: #555;
+  font-weight: 500;
+}
+
+.maps-link {
+  color: #999;
+  text-decoration: underline;
+  font-size: 11px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 6px 0;
+  color: #222;
+}
+
+.date {
+  font-weight: 600;
+  font-size: 12px;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.description {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  .card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .card-img {
+    width: 100%;
+    height: 220px;
+  }
+
+  .card-info {
+    align-items: center;
+  }
+
+  .location-row {
+    justify-content: center;
+  }
+}
+
+/* Style Font Awesome icon */
+.pin {
+  color: #f55;
+  font-size: 14px;
+}
+
